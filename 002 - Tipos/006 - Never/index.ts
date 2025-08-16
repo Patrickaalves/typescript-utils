@@ -8,7 +8,7 @@ const loop = (): never => {
   }
 };
 
-const validate = (value: any) => {
+const validate = (value: string | number | object) => {
   if (typeof value === "string") {
     return console.log("É um string");
   } else if (typeof value === "number") {

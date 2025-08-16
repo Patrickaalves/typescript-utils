@@ -12,9 +12,14 @@ class Pessoa {
   protected nome: string = "";
   protected idade: number = 0;
 
-  constructor(nome: string, idade: number) {
-    this.nome = nome;
-    this.idade = idade;
+  // assinaturas (somente declarações, sem corpo)
+  constructor();
+  constructor(nome: string, idade: number);
+
+  // implementação real do construtor
+  constructor(nome?: string, idade?: number) {
+    if (nome) this.nome = nome;
+    if (idade) this.idade = idade;
   }
 
   public comer(comida: string) {
@@ -30,7 +35,7 @@ class Dener extends Pessoa {
   private profissao: string = "Programador";
 
   constructor() {
-    super("Dener", 31);
+    super();
   }
 
   public getProfissao() {
@@ -48,3 +53,4 @@ class Maria extends Pessoa {
 }
 
 const maria = new Maria();
+console.log()

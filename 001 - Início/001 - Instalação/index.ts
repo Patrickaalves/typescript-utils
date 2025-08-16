@@ -3,7 +3,7 @@
 // tsc --init
 
 // Plugin: Code Runner
-// npm i -g ts-node
+// npm i -g ts-node // ele fica rodando para que a gente não prescise compilar toda hora nosso typescript (somente para estudo)
 // ctrl + alt + n
 
 console.log("npm install -g typescript");
